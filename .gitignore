@@ -1,0 +1,31 @@
+# KiCad lock files (created while a project/file is open)
+*.lck
+
+# KiCad per-user view settings (open sheets, layer visibility, zoom)
+*.kicad_prl
+
+# KiCad automatic backups and local history (machine-local, large)
+*-backups/
+.history/
+.history
+
+# KiCad caches, autosaves and editor backups (*.kicad_sch-bak, VELION_VCU_Library.bak, ...)
+fp-info-cache
+_autosave-*
+\#auto_saved_files\#
+*.bak
+*-bak
+
+# CI export temp board (scripts/export.sh)
+_ci_onboard.*
+
+# Local tool / OS / editor clutter
+.claude/
+.DS_Store
+Thumbs.db
+*~
+_netlist.xml
+
+# Python bytecode
+__pycache__/
+*.pyc

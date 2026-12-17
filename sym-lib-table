@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "VELION_Adapter_Library") (type "KiCad") (uri "${KIPRJMOD}/Libs/Symbols/VELION_Adapter_Library.kicad_sym") (options "") (descr "VELION adapter boards project library"))
+)
